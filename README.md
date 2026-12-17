@@ -49,6 +49,7 @@ Original filenames, distribution sources, version information, and SHA-256 check
 | --- | --- | --- | --- | --- | --- |
 | Discord | Applications & Software | Stable | x64 | [DiscordSetup.exe](Applications/Discord/DiscordSetup.exe) | `8cd197b8fdc0620dbf7aa15484bdd68f63536bce7ce6e290e301742de47bcb1e` |
 | WizTree | Applications & Software | 4.35 | Windows | [wiztree_4_35_setup.exe](Applications/WizTree/wiztree_4_35_setup.exe) | `8c7a9432f2d92dc51c2aa2d46bdf96525cce88241e63964e1f7f23cba3ab4c22` |
+| WizTree | Applications & Software | 4.35 | Windows Portable | [wiztree_4_35_portable.zip](Applications/WizTree/wiztree_4_35_portable.zip) | `b3bcbc0b30270eb3f18128ec79b2ec26366a0a850cfb7c278b1ad9b83642168e` |
 | WizTree | Applications & Software | 1.01 | macOS | [WizTreeMac_1_01.dmg](Applications/WizTree/WizTreeMac_1_01.dmg) | `8648e92d42aff01b5e8bb64f13f59d7dc205b5151bb609e8eb94189900823ee5` |
 | Rufus | System Utilities | Standard | x64 | [rufus-4.16_x64.exe](System-Utilities/Rufus/rufus-4.16_x64.exe) | `8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc` |
 | Rufus | System Utilities | Standard | x86 | [rufus-4.16_x86.exe](System-Utilities/Rufus/rufus-4.16_x86.exe) | `bf7375002ba867327d86c32839cff8dd7dd798853ac750a918312ccdcc3bd86a` |
