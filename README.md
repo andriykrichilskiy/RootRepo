@@ -55,10 +55,6 @@ Original filenames, distribution sources, version information, and SHA-256 check
 | WizTree | Applications & Software | 1.01 | Linux AArch64 | [WizTreeNix_1_01_aarch64.AppImage](Applications/WizTree/WizTreeNix_1_01_aarch64.AppImage) | `0f7b14a707b30088fc207e7ef23a364d6273ad68896249d5a79a35522067397f` |
 | Screen Studio | Applications & Software | 4.2.1-5132 | Apple Silicon | [Screen Studio 4.2.1-5132 Apple Silicon.dmg](Applications/Screen-Studio/Screen%20Studio%204.2.1-5132%20Apple%20Silicon.dmg) | `b561ece38029fc0748b88ba10242ab83939023d38267f29b51a668f3681d0b22` |
 | Screen Studio | Applications & Software | 4.2.1-5132 | Intel | [Screen Studio 4.2.1-5132 Intel.dmg](Applications/Screen-Studio/Screen%20Studio%204.2.1-5132%20Intel.dmg) | `8f82e023d57e36d335f1b0e18368dc5ca5d61f09a044d8066300ced4fa1fbc1b` |
-| DaVinci Resolve | Applications & Software | 21 Free | macOS | [Official download page](https://www.blackmagicdesign.com/products/davinciresolve) | — |
-| DaVinci Resolve | Applications & Software | 21 Free | Linux | [Official download page](https://www.blackmagicdesign.com/products/davinciresolve) | — |
-| DaVinci Resolve | Applications & Software | 21 Free | Windows x86 | [Official download page](https://www.blackmagicdesign.com/products/davinciresolve) | — |
-| DaVinci Resolve | Applications & Software | 21 Free | Windows ARM | [Official download page](https://www.blackmagicdesign.com/products/davinciresolve) | — |
 | Rufus | System Utilities | Standard | x64 | [rufus-4.16_x64.exe](System-Utilities/Rufus/rufus-4.16_x64.exe) | `8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc` |
 | Rufus | System Utilities | Standard | x86 | [rufus-4.16_x86.exe](System-Utilities/Rufus/rufus-4.16_x86.exe) | `bf7375002ba867327d86c32839cff8dd7dd798853ac750a918312ccdcc3bd86a` |
 | Rufus | System Utilities | Standard | ARM64 | [rufus-4.16_arm64.exe](System-Utilities/Rufus/rufus-4.16_arm64.exe) | `301e7bfe41d7fa15bf75da189302eb797986a77629ea4e41b172431beef2744c` |
