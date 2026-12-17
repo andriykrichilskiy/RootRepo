@@ -47,7 +47,7 @@ Original filenames, distribution sources, version information, and SHA-256 check
 
 | Software | Category | Edition | Architecture | Filename | SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| Rufus | System Utilities | Standard | x64 | `rufus-4.16.exe` | `8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc` |
+| Rufus | System Utilities | Standard | x64 | `rufus-4.16_x64.exe` | `8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc` |
 | Rufus | System Utilities | Standard | x86 | `rufus-4.16_x86.exe` | `bf7375002ba867327d86c32839cff8dd7dd798853ac750a918312ccdcc3bd86a` |
 | Rufus | System Utilities | Standard | ARM64 | `rufus-4.16_arm64.exe` | `301e7bfe41d7fa15bf75da189302eb797986a77629ea4e41b172431beef2744c` |
 
